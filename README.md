@@ -1,1 +1,36 @@
 # kinexys-alternatives-check
+# Kinexys alternatives: read-only on-chain check
+
+Supporting evidence for an article on alternatives to JPMorgan Kinexys for banks. Checked on 28 December 2026.
+
+## Run
+
+```
+python3 kinexys_rayls_check.py
+```
+
+Uses the Python 3 standard library only. No wallet, keys or transactions. A new run reads newer blocks, so values and the hash can differ.
+
+## JPMD results
+
+| Network | Block | Total supply | Cap | Paused |
+|---|---|---|---|---|
+| Ethereum | 26,728,431 | 0.00 | 10,000,000.00 | true |
+| Base | 76,329,549 | 1,001,000.00 | 5,000,000.00 | false |
+
+## Rayls testnet (Enygma Public pilot)
+
+At block 30,676,876 the UserRegistry holds a 1,184-byte auditor public key. Its owner is `0xbf099175a241194c38e977735d59ccb22596d775`.
+
+## SHA-256 of results.json
+
+```
+d7a6929b613817fb45318db425f680e1bccb58ba03cc133e0a5ddf3c46b21e00
+```
+
+## Limits
+
+- The permissioned Kinexys deposit account ledger was not checked.
+- The Rayls read covers a testnet pilot, not a Rayls Private Network.
+- A stored auditor key does not show that any transaction was decrypted.
+- Values are a snapshot at the listed blocks. No conclusion is drawn about why a contract is paused.
