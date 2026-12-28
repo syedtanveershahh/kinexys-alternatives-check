@@ -1,0 +1,47 @@
+{
+  "JPM Coin on Ethereum": {
+    "rpc": "https://ethereum.publicnode.com",
+    "chainId": 1,
+    "contract": "0xb2906cCED1b2c8330480414CeFA1eb52bDBd73A3",
+    "block": 26728431,
+    "blockTimeUTC": "2026-12-28T11:10:23+00:00",
+    "implementation": "0x390eae68465090e8a1e4b202b5ccb6ae3142583f",
+    "name": "JPMD",
+    "symbol": "JPMD",
+    "decimals": 2,
+    "totalSupply": 0,
+    "paused": true,
+    "cap": 1000000000,
+    "lockPeriod": 7200,
+    "lockExpiryPeriod": 86400
+  },
+  "JPM Coin on Base": {
+    "rpc": "https://mainnet.base.org",
+    "chainId": 8453,
+    "contract": "0x7e0aedc93d9f898be835a44bfca3842e52416b82",
+    "block": 76329549,
+    "blockTimeUTC": "2026-12-28T11:11:25+00:00",
+    "implementation": "0x620244706ba6c771ec417662a0bfb6fe6d1c5ae2",
+    "name": "JPMD",
+    "symbol": "JPMD",
+    "decimals": 2,
+    "totalSupply": 100100000,
+    "paused": false,
+    "cap": 500000000,
+    "lockPeriod": 7200,
+    "lockExpiryPeriod": 86400
+  },
+  "Enygma Public UserRegistry (Rayls TESTNET pilot)": {
+    "rpc": "https://testnet-rpc.rayls.com",
+    "chainId": 7295799,
+    "contract": "0xA473291FFb33e2276F364fAE169f03c4406719e9",
+    "block": 30676876,
+    "blockTimeUTC": "2026-12-28T11:11:24+00:00",
+    "implementation": "0x2b42b07db605aea29ef2768d249ce8d17c4267f4",
+    "owner": "0xbf099175a241194c38e977735d59ccb22596d775",
+    "auditorPublicKey": {
+      "bytes": 1184,
+      "sha256": "027183d19af82fe4081437d5e161b3343a3c3b679dc9691c6f3762153b8bdfa9"
+    }
+  }
+}
