@@ -1,0 +1,15 @@
+{
+  "rpc": "https://mainnet.base.org",
+  "token": "0x7e0aedc93d9f898be835a44bfca3842e52416b82",
+  "block": 77875275,
+  "timeUTC": "2027-01-01T01:03:51.648127+00:00",
+  "outsiderAllowed": false,
+  "outsiderToOutsider": {
+    "outcome": "rejected",
+    "message": "execution reverted",
+    "revertData": "0x1a59ff330000000000000000000000001111111111111111111111111111111111111111",
+    "reason": "ERC20Disallowed",
+    "blocked": "sender"
+  },
+  "control": "not run: HTTP Error 403: Forbidden"
+}
