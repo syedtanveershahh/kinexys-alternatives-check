@@ -1,7 +1,7 @@
-# kinexys-alternatives-check
+
 # Kinexys alternatives: read-only on-chain check
 
-Supporting evidence for an article on alternatives to JPMorgan Kinexys for banks. Checked on 28 December 2026.
+Supporting evidence for an article on alternatives to JPMorgan Kinexys for banks. Checked on 28 December 2026 and 1 January 2027.
 
 ## Run
 
