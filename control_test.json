@@ -1,0 +1,12 @@
+{
+  "token": "0x7e0aedc93d9f898be835a44bfca3842e52416b82",
+  "block": 78139483,
+  "timeUTC": "2027-01-01T15:44:33.131610+00:00",
+  "holder": "0xAF66...c8E6",
+  "holderAllowed": true,
+  "holderHasBalance": true,
+  "outsiderAllowed": false,
+  "holderToItself": "would succeed",
+  "holderToOutsider": "rejected: ERC20Disallowed (receiver)",
+  "outsiderToHolder": "rejected: ERC20Disallowed (sender)"
+}
