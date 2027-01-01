@@ -34,3 +34,17 @@ d7a6929b613817fb45318db425f680e1bccb58ba03cc133e0a5ddf3c46b21e00
 - The Rayls read covers a testnet pilot, not a Rayls Private Network.
 - A stored auditor key does not show that any transaction was decrypted.
 - Values are a snapshot at the listed blocks. No conclusion is drawn about why a contract is paused.
+
+## Access test on Base (1 January 2027)
+
+```
+python3 jpmd_access_test.py
+```
+
+At block 77,875,275 a simulated zero-value transfer from an address that is not allow-listed was rejected with `ERC20Disallowed`. Nothing was sent. The holder comparison did not run (HTTP 403).
+
+SHA-256 of access_test.json:
+
+```
+67a3e4c3bf44f442e09192041b9a452f713bb35de3b51f7e1a240cbea6fb43f0
+```
