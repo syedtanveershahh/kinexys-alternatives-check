@@ -48,3 +48,16 @@ SHA-256 of access_test.json:
 ```
 67a3e4c3bf44f442e09192041b9a452f713bb35de3b51f7e1a240cbea6fb43f0
 ```
+## Control test on Base (1 January 2027)
+
+```
+python3 jpmd_control_test.py
+```
+
+The script asks for a holder address. At block 78,139,483, using an allow-listed holder (0xAF66...c8E6): holder to itself would succeed, holder to an unlisted address was rejected (receiver), and an unlisted address to the holder was rejected (sender). Nothing was sent.
+
+SHA-256 of control_test.json:
+
+```
+b5f1b4863d1b761f5d5f1c83b5497eb00a3c7adfbee5503a4faf4dbe1e23bce8
+```
