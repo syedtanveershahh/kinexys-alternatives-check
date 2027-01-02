@@ -43,6 +43,8 @@ python3 jpmd_access_test.py
 ```
 
 At block 77,875,275 a simulated zero-value transfer from an address that is not allow-listed was rejected with `ERC20Disallowed`. Nothing was sent. The holder comparison did not run in this first test (HTTP 403). It was run later: see the control test below.
+
+
 SHA-256 of access_test.json:
 
 ```
