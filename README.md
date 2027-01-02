@@ -34,6 +34,7 @@ d7a6929b613817fb45318db425f680e1bccb58ba03cc133e0a5ddf3c46b21e00
 - The Rayls read covers a testnet pilot, not a Rayls Private Network.
 - A stored auditor key does not show that any transaction was decrypted.
 - Values are a snapshot at the listed blocks. No conclusion is drawn about why a contract is paused.
+- Contract source was read only for the Ethereum implementation, not the Base implementation.
 
 ## Access test on Base (1 January 2027)
 
@@ -41,8 +42,7 @@ d7a6929b613817fb45318db425f680e1bccb58ba03cc133e0a5ddf3c46b21e00
 python3 jpmd_access_test.py
 ```
 
-At block 77,875,275 a simulated zero-value transfer from an address that is not allow-listed was rejected with `ERC20Disallowed`. Nothing was sent. The holder comparison did not run (HTTP 403).
-
+At block 77,875,275 a simulated zero-value transfer from an address that is not allow-listed was rejected with `ERC20Disallowed`. Nothing was sent. The holder comparison did not run in this first test (HTTP 403). It was run later: see the control test below.
 SHA-256 of access_test.json:
 
 ```
@@ -54,7 +54,7 @@ SHA-256 of access_test.json:
 python3 jpmd_control_test.py
 ```
 
-The script asks for a holder address. At block 78,139,483, using an allow-listed holder (0xAF66...c8E6): holder to itself would succeed, holder to an unlisted address was rejected (receiver), and an unlisted address to the holder was rejected (sender). Nothing was sent.
+The script asks for a holder address. At block 78,139,483, using an allow-listed holder (0xAF66bdc2909446CC44e4C7b1Eb31C77039f6c8E6): holder to itself would succeed, holder to an unlisted address was rejected (receiver), and an unlisted address to the holder was rejected (sender). Nothing was sent.
 
 SHA-256 of control_test.json:
 
